@@ -50,6 +50,30 @@
 ```
 [[frame.tex|source/frame.tex]] - [[frame.pdf|source/frame.pdf]]
 
+## Picture frame
+
+```latex
+\begin{xpic}[h]{my-high-picture}
+  \bf\color{white}Text
+\end{xpic}
+\begin{xpic}[w]{my-high-picture}
+  \bf\color{white}Text
+\end{xpic}
+\begin{xpic}{my-high-picture}
+  \bf\color{white}Text
+\end{xpic}
+\begin{xpic}[h]{my-wide-picture}
+  \bf\color{white}Text
+\end{xpic}
+\begin{xpic}[w]{my-wide-picture}
+  \bf\color{black}Text
+\end{xpic}
+\begin{xpic}{my-wide-picture}
+  \bf\color{black}Text
+\end{xpic}
+```
+[[pic.tex|source/pic.tex]] - [[pic.pdf|source/pic.pdf]]
+
 ## Available color themes
 
 * violet
