@@ -1,3 +1,3 @@
 Welcome to the polytechnique-beamer wiki!
 
-1. [[Install|Install.md]]
+1. [[Install|wiki/install]]
