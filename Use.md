@@ -4,6 +4,7 @@
 
 # Basic document using `polytechnique-beamer`
 
+[[basic.tex|source/basic.tex]]
 ```latex
 \documentclass[aspectratio=169]{beamer}
 \usepackage[utf8]{inputenc}
