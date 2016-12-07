@@ -18,4 +18,4 @@
   \maketitle
 \end{document}
 ```
-[[basic.tex|source/basic.tex]] -> [[basic.pdf|source/basic.pdf]]
+[[basic.tex|source/basic.tex]] - [[basic.pdf|source/basic.pdf]]
