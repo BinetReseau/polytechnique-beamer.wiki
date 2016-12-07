@@ -54,3 +54,7 @@
 * grey
 * red
 * blue
+* purple
+* green
+* yellow
+* turquoise
