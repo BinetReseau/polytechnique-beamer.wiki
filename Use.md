@@ -44,9 +44,9 @@
 ## Frames
 
 ```latex
-\begin{xframe}{Title}{Subtitle}
+\begin{frame}{Title}{Subtitle}
   Simple content
-\end{xframe}
+\end{frame}
 ```
 [[frame.tex|source/frame.tex]] - [[frame.pdf|source/frame.pdf]]
 
