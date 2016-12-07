@@ -28,6 +28,7 @@
 ```latex
 \xsection{violet}[Short-title]{Title}
 \xsection{violet}[Short-title]{Title}[my-picture]
+\xsection*{violet}{Title}
 ```
 [[section.tex|source/section.tex]] - [[section.pdf|source/section.pdf]]
 
@@ -35,7 +36,8 @@
 
 ```latex
 \xsubsection{violet}[Short-title]{Title}{Subtitle}
-\xsubsection{violet}[Short-title]{Title}{Subtitle\\with new line}[my-picture]
+\xsubsection{violet}[Short-title]{Title}{Subtitle}[my-picture]
+\xsubsection{violet}[Short-title]{Title}{}
 ```
 [[subsection.tex|source/subsection.tex]] - [[subsection.pdf|source/subsection.pdf]]
 
