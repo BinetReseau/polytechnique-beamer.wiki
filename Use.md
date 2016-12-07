@@ -4,7 +4,6 @@
 
 # Basic document using `polytechnique-beamer`
 
-[[basic.tex|source/basic.tex]]
 ```latex
 \documentclass[aspectratio=169]{beamer}
 \usepackage[utf8]{inputenc}
@@ -19,3 +18,4 @@
   \maketitle
 \end{document}
 ```
+[[basic.tex|source/basic.tex]] -> [[basic.pdf|source/basic.pdf]]
