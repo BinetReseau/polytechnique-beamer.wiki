@@ -47,3 +47,10 @@
 \end{xframe}
 ```
 [[frame.tex|source/frame.tex]] - [[frame.pdf|source/frame.pdf]]
+
+## Available color themes
+
+* violet
+* grey
+* red
+* blue
