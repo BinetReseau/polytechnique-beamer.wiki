@@ -3,6 +3,7 @@
 `polytechnique-beamer` uses a weird trick with `.pdf` files for its graphisms. Therefore the pictures are only available in `pdf` format. You would then need to use `PDFLaTeX` in order to compile correctly your documents.
 
 # Basic document using `polytechnique-beamer`
+**_This only works on the `somuchbloat` branch_**
 
 ```latex
 \documentclass[aspectratio=169]{beamer}
@@ -19,3 +20,30 @@
 \end{document}
 ```
 [[basic.tex|source/basic.tex]] - [[basic.pdf|source/basic.pdf]]
+
+# Commands to populate documents with content
+
+## Sections
+
+```latex
+\xsection{violet}[Short-title]{Title}
+\xsection{violet}[Short-title]{Title}[my-picture]
+```
+[[section.tex|source/section.tex]] - [[section.pdf|source/section.pdf]]
+
+## Sub sections
+
+```latex
+\xsubsection{violet}[Short-title]{Title}{Subtitle}
+\xsubsection{violet}[Short-title]{Title}{Subtitle\\with new line}[my-picture]
+```
+[[subsection.tex|source/subsection.tex]] - [[subsection.pdf|source/subsection.pdf]]
+
+## Frames
+
+```latex
+\begin{xframe}{Title}{Subtitle}
+  Simple content
+\end{xframe}
+```
+[[frame.tex|source/frame.tex]] - [[frame.pdf|source/frame.pdf]]
