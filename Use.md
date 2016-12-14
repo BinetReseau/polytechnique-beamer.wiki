@@ -111,7 +111,7 @@
 ```
 [[blocks.tex|source/blocks.tex]] - [[blocks.pdf|source/blocks.pdf]]
 
-## Available color themes
+# Available color themes
 
 * violet
 * grey
@@ -121,3 +121,32 @@
 * green
 * yellow
 * turquoise
+
+# Available options
+
+## Simple foot
+
+*I don't want to see the title in the footer.*
+
+```latex
+\usepackage[simplefoot]{beamerx}
+```
+[[simplefoot.tex|source/simplefoot.tex]] - [[simplefoot.pdf|source/simplefoot.pdf]]
+
+## Simple head
+
+*I don't want the arms in the header.*
+
+```latex
+\usepackage[simplehead]{beamerx}
+```
+[[simplehead.tex|source/simplehead.tex]] - [[simplehead.pdf|source/simplehead.pdf]]
+
+## Simple blocks
+
+*I wan't simple blocks without decoration.*
+
+```latex
+\usepackage[simplebloc]{beamerx}
+```
+[[simplebloc.tex|source/simplebloc.tex]] - [[simplebloc.pdf|source/simplebloc.pdf]]
