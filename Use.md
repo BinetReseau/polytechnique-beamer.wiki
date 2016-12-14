@@ -3,7 +3,6 @@
 `polytechnique-beamer` uses a weird trick with `.pdf` files for its graphisms. Therefore the pictures are only available in `pdf` format. You would then need to use `PDFLaTeX` in order to compile correctly your documents.
 
 # Basic document using `polytechnique-beamer`
-**_This only works on the `somuchbloat` branch_**
 
 ```latex
 \documentclass[aspectratio=169]{beamer}
