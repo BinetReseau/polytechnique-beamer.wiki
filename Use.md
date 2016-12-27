@@ -1,8 +1,8 @@
 # Compiling
 
-The `polytechnique-beamer` package uses a weird trick with `.pdf` files for its graphisms. Therefore the pictures are only available in `pdf` format. You would then need to use `PDFLaTeX` in order to compile correctly your documents.
+The `polytechnique-beamer` package uses a weird trick with `.pdf` files for its graphisms. Therefore the pictures are only available in `pdf` format. You would then need to use `PDFLaTeX`, `XeLaTeX` or `LuaLaTeX` in order to compile correctly your documents.
 
-If you ever encounter troubles while trying to open one of your `.pdf` files, it means that your reader is not compliant enough. You can generally solve this by adding the following line **at the very beginning** of your `.tex` file (before `\documentclass`).
+If you ever encounter troubles while trying to open one of your `.pdf` files made with `PDFLaTeX`, it might mean that your reader is not compliant enough. You can generally solve this by adding the following line **at the very beginning** of your `.tex` file (before `\documentclass`).
 
 ```latex
 \pdfminorversion=4
