@@ -13,6 +13,7 @@ If you ever encounter troubles while trying to open one of your `.pdf` files mad
 ```latex
 \documentclass[aspectratio=169]{beamer}
 \usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
 \usepackage[frenchb]{babel}
 
 \usepackage{beamerx}
@@ -78,6 +79,37 @@ If you ever encounter troubles while trying to open one of your `.pdf` files mad
 \end{xpic}
 ```
 [[pic.tex|source/pic.tex]] - [[pic.pdf|source/pic.pdf]]
+
+```latex
+\begin{picframe}[darkbw]{image.jpg}{About cats}
+  \begin{columns}[t,onlytextwidth]
+    \begin{column}{0.25\textwidth}
+      \begin{block}{Domestic}
+        Cats have been domesticated for 4000 years.
+      \end{block}
+      \begin{block}{Speed}
+        Cats can travel at speeds of up to 30km per hour.
+      \end{block}
+    \end{column}
+    \begin{column}{0.25\textwidth}
+      \begin{block}{Groups}
+        While not well known, the collective nouns used for cats and kittens are a clowder of cats and a kindle of kittens.
+        \vspace*{5ex}
+      \end{block}
+    \end{column}
+    \begin{column}{0.5\textwidth-1ex}
+    \end{column}
+  \end{columns}
+\end{picframe}
+```
+[[picframe.tex|source/picframe.tex]] - [[picframe.pdf|source/picframe.pdf]]
+
+Color themes for `picframe` :
+
+* darkbw
+* dark
+* lightbw
+* light
 
 ## Blocks
 
