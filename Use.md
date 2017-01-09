@@ -12,8 +12,8 @@ If you ever encounter troubles while trying to open one of your `.pdf` files mad
 
 ```latex
 \documentclass[aspectratio=169]{beamer}
-\usepackage[utf8]{inputenc}
-\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}              % Only when compiling
+\usepackage[T1]{fontenc}                 % with PDFLaTeX
 \usepackage[frenchb]{babel}
 
 \usepackage{beamerx}
