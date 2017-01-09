@@ -181,7 +181,7 @@ Color themes for `picframe` :
 
 ## Simple blocks
 
-*I wan't simple blocks without decoration.*
+*I want simple blocks without decoration.*
 
 ```latex
 \usepackage[simplebloc]{beamerx}
