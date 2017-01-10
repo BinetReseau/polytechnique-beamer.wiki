@@ -21,17 +21,18 @@ To install `LaTeX`, depending on your system you should :
 
 The dependencies should be installed, you just have to install the `polytechnique-beamer` package. Depending on your system you have to put the `source` folder at the right location, then update the database. [see:Google for now][sty-install]
 
-### On UNIX (linux,macOS)
+### Automatic install
 
-You can run the install script from the main folder :
+Open a terminal as administrator/root in the main folder containing `README.md` then launch the corresponding installation script.
 
 ```sh
-sudo ./install/unix.sh
+install/unix.sh
+install/windows.bat
 ```
 
 This will automatically install the fonts and the source files in the right folders.
 
-### Manual install (windows,broken auto install)
+### Manual install (broken auto install)
 
 First you need to figure out where is your `texmf` folder.
 
