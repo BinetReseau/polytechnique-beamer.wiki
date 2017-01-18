@@ -23,7 +23,7 @@ The dependencies should be installed, you just have to install the `polytechniqu
 
 ### Automatic install
 
-Open a terminal as administrator/root in the main folder containing `README.md` then launch the corresponding installation script.
+Launch the installation script (in the `install/` folder) corresponding to your OS. You have to be administrator.
 
 ```sh
 install/unix.sh
@@ -37,7 +37,7 @@ This will automatically install the fonts and the source files in the right fold
 First you need to figure out where is your `texmf` folder.
 
 * On unix and many windows install, you can open a terminal and run `kpsewhich -var-value=TEXMFLOCAL`. It will give you the path to texmf.
-* On other windows installs, you can use [this forum][texmf@miktex] to find the `CommonData` path.
+* On other windows installs, you can use [this forum][texmf@miktex] to find the `CommonData` path or execute the same command as in unix in a terminal. A terminal can be launched by pressing `Win+R` then typing `cmd`.
 
 Then you need to create the two folders :
 
