@@ -13,13 +13,16 @@ If you ever encounter troubles while trying to open one of your `.pdf` files mad
 ```latex
 \documentclass[aspectratio=169]{beamer}
 \usepackage[utf8]{inputenc}              % Only when compiling
-\usepackage[T1]{fontenc}                 % with PDFLaTeX
+\usepackage[T1]{fontenc}                 % with PDFLaTeX.
 \usepackage[frenchb]{babel}
 
 \usepackage{beamerx}
 
 \title[Subtitle]{Title}
 \author{John Smith}
+
+\company{ACME Corporation}               % To put next to
+                                         % "ÉCOLE POLYTECHNIQUE".
 
 \begin{document}
   \maketitle
