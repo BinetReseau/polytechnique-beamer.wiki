@@ -23,6 +23,9 @@ If you ever encounter troubles while trying to open one of your `.pdf` files mad
 
 \company{ACME Corporation}               % To put next to
                                          % "ÉCOLE POLYTECHNIQUE".
+\logo{my-logo.png}                       % To add a logo to the
+                                         % titlepage. Careful with
+                                         % the aspect.
 
 \begin{document}
   \maketitle
