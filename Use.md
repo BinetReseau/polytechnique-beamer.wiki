@@ -56,7 +56,7 @@ If you ever encounter troubles while trying to open one of your `.pdf` files mad
 ## Frames
 
 ```latex
-\begin{frame}{Title}{Subtitle}
+\begin{frame}{Title}
   Simple content
 \end{frame}
 ```
