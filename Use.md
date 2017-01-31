@@ -206,3 +206,11 @@ Color themes for `picframe` :
 \usepackage[simplebloc]{beamerx}
 ```
 [[simplebloc.tex|source/simplebloc.tex]] - [[simplebloc.pdf|source/simplebloc.pdf]]
+
+## Old (4:3) screen
+
+*The screen ratio I'm using is 4:3.*
+
+```latex
+\usepackage[oldscreen]{beamerx}
+```
