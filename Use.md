@@ -12,8 +12,13 @@ If you ever encounter troubles while trying to open one of your `.pdf` files mad
 
 ```latex
 \documentclass[aspectratio=169]{beamer}
+
 \usepackage[utf8]{inputenc}              % Only when compiling
 \usepackage[T1]{fontenc}                 % with PDFLaTeX.
+
+\usepackage{fontspec}                    % Only when not compiling
+                                         % with PDFLaTeX.
+
 \usepackage[frenchb]{babel}
 
 \usepackage{beamerx}
@@ -23,9 +28,11 @@ If you ever encounter troubles while trying to open one of your `.pdf` files mad
 
 \company{ACME Corporation}               % To put next to
                                          % "ÉCOLE POLYTECHNIQUE".
-\logo{my-logo.png}                       % To add a logo to the
+\logo[scale]{my-logo.png}                % To add a logo to the
                                          % titlepage. Careful with
                                          % the aspect.
+                                         % Scale is the size factor of
+                                         % the logo.
 
 \begin{document}
   \maketitle
@@ -184,6 +191,12 @@ Color themes for `picframe` :
 \usepackage[simplehead]{beamerx}
 ```
 [[simplehead.tex|source/simplehead.tex]] - [[simplehead.pdf|source/simplehead.pdf]]
+
+*I don't want the section title in the header.*
+
+```latex
+\usepackage[notochead]{beamerx}
+```
 
 ## Simple blocks
 
